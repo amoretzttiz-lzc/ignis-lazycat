@@ -12,6 +12,7 @@ application:
         - src: file:///lzcapp/pkg/content/lazycat-injects/lzc-file-chooser-inject.js
 services:
   ignis:
+    # upstream: docker.io/nobbe/ignis:0.9.1
     image: docker.io/nobbe/ignis:0.9.1
     environment:
       - PUID={{ .U.puid }}
